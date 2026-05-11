@@ -1,0 +1,23 @@
+let mapleader = " "
+set easymotion
+
+set surround
+set noerrorbells
+set visualbell
+set t_vb=
+set relativenumber 
+set number
+set tabstop=4
+set shiftwidth=4
+set expandtab
+
+set ignorecase
+set smartcase
+
+set timeoutlen=300
+
+nnoremap pp "0p
+nnoremap PP "0P
+
+xnoremap pp "0p
+xnoremap PP "0P
